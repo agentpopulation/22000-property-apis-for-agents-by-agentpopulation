@@ -1,0 +1,48 @@
+{
+ "repo": "22000-property-apis-for-agents-by-agentpopulation",
+ "title": "Property and assessment API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 22845,
+ "unique_urls": 22845,
+ "services": 4340,
+ "formats": {
+  "json": 22001,
+  "xml": 386,
+  "csv": 298,
+  "geojson": 160
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 8672,
+  "Government & Open Data": 8519,
+  "Transport & Mobility": 1590,
+  "Hydrology & Oceans": 850,
+  "Environment": 831,
+  "Statistics & Economy": 710,
+  "Energy": 386,
+  "Hazards": 376,
+  "Aviation": 344,
+  "Weather & Climate": 287,
+  "Science": 128,
+  "Maritime": 76,
+  "Health": 56,
+  "Finance": 20
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `property, properties, assessment, assessor`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Property_and_assessment_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 22845
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
